@@ -10,7 +10,7 @@ An interactive cinema seat-booking page that shows a 3D view of the screen from 
 **Features**
 
 3D view from the chosen seat that changes with row, position and distance from the screen.  
-Live demo: GIF of the seat map and 3D view src="https://github.com/user-attachments/assets/74d86097-7178-4847-9c3a-00c34f7b4966" />
+Live demo: GIF of the seat map and 3D view src="https://github-production-user-asset-6210df.s3.amazonaws.com/351097202/721766828-74d86097-7178-4847-9c3a-00c34f7b4966.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T200517Z&X-Amz-Expires=300&X-Amz-Signature=860524bc70bee58e5cade6909747519e41f913aef3a6f8dc32e33efa28caad1d&X-Amz-SignedHeaders=host&response-content-type=image%2Fgif" />
 
 **How it works**
 The 3D camera moves to that spot and faces the screen, showing the real viewing angle.
