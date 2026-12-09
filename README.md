@@ -17,12 +17,17 @@ Dubai-based developer. M.Sc. Computer Science & Engineering, B.Sc. Electrical & 
 
 ### 🚀 Projects
 
-**🎬 Theator-Cinema** — seat booking with a live 3D preview of the screen from the seat you pick, so you know the view before you book. *HTML, CSS, JavaScript, Three.js*
+**🎬 Theator-Cinema** — seat booking with a live 3D preview of the screen from the seat you pick, so you know the view before you book. 
 
 <img src="https://github.com/user-attachments/assets/74d86097-7178-4847-9c3a-00c34f7b4966" alt="Seat map and 3D view demo" width="600" />
 
+
 **🚚 BenDelivr** — website for a Dubai moving & delivery service (homes, offices, furniture, appliances) across the UAE, with quote requests by WhatsApp, phone, email or form.
+
+**🧽Chisti Clean** — English/Arabic website for a Dubai cleaning service (homes, villas, offices), with clear prices and a booking form that opens a ready-to-send WhatsApp message.
 
 ### 📫 Contact
 
 gowabernard@gmail.com
+
+
