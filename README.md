@@ -1,4 +1,4 @@
-## Hi, I am a Dubai based web-developer with M.Sc. in Computer Science & Engineering, B.Sc. in Electrical & Power Engineering (MISIS University, Moscow).
+## Hi, I am a web-developer with M.Sc. in Computer Science & Engineering, B.Sc. in Electrical & Power Engineering (MISIS University, Moscow).
 
 ### 🛠 Skills
 
