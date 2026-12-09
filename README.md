@@ -1,6 +1,6 @@
 ## Hi, I'm Bernard Gowa 👋
 
-Dubai-based developer. M.Sc. Computer Science & Engineering, B.Sc. Electrical & Power Engineering (MISIS University, Moscow).
+Dubai based web-developer. M.Sc. Computer Science & Engineering, B.Sc. Electrical & Power Engineering (MISIS University, Moscow).
 
 ### 🛠 Skills
 
